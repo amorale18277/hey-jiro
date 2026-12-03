@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "hey-jiro-control": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/bootstrap.mjs"
+      ],
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      }
+    }
+  }
+}

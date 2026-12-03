@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="waveGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+  </defs>
+  <!-- Fondo circular con ~10% margen -->
+  <circle cx="64" cy="64" r="50" fill="url(#bgGrad)" stroke="#E2E8F0" stroke-width="3"/>
+  <!-- Ondas de voz externas -->
+  <path d="M29 50 C23 58 23 70 29 78" fill="none" stroke="url(#waveGrad)" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M99 50 C105 58 105 70 99 78" fill="none" stroke="url(#waveGrad)" stroke-width="4.5" stroke-linecap="round"/>
+  <!-- Cápsula del micrófono -->
+  <rect x="53" y="32" width="22" height="36" rx="11" fill="#FFFFFF"/>
+  <!-- Soporte U del micrófono -->
+  <path d="M43 58 C43 72 52 80 64 80 C76 80 85 72 85 58" fill="none" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <!-- Base -->
+  <line x1="64" y1="80" x2="64" y2="94" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+  <line x1="50" y1="94" x2="78" y2="94" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/>
+</svg>

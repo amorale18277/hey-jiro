@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "hey-jiro",
+  "displayName": "Hey Jiro Voice Wake",
+  "version": "1.0.0",
+  "description": "Hands-free background wake-word activator ('Hey Jiro' / 'Oye Jiro') for Windows that focuses Antigravity and starts Voice Mode anytime.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Inicia Hey Jiro en segundo plano para activar el modo voz diciendo 'Hey Jiro'",
+    "Muestra el estado actual de Hey Jiro, frases activas y atajo de pausa",
+    "Configura Hey Jiro para iniciar automáticamente con Windows"
+  ],
+  "author": {
+    "name": "Andres David Morales Baquero",
+    "url": "https://github.com/amorale18277"
+  },
+  "homepage": "https://github.com/amorale18277/hey-jiro#readme",
+  "repository": "https://github.com/amorale18277/hey-jiro",
+  "license": "MIT",
+  "keywords": [
+    "voice",
+    "wake-word",
+    "hey-jiro",
+    "hands-free",
+    "microphone",
+    "windows",
+    "speech-recognition"
+  ]
+}

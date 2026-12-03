@@ -1,0 +1,10 @@
+node_modules/
+pydeps/
+__pycache__/
+*.pyc
+*.exe
+*.pdb
+*.log
+hey_jiro.log
+.DS_Store
+.env

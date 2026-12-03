@@ -1,0 +1,51 @@
+{
+  "wakePhrases": [
+    "Hey Jiro",
+    "Hi Jiro",
+    "Oye Jiro",
+    "Hola Jiro",
+    "Hey Giro",
+    "Hi Giro",
+    "Oye Giro",
+    "Hola Giro",
+    "Ei Jiro",
+    "Ay Jiro",
+    "Jiro activa voz",
+    "Jiro modo voz"
+  ],
+  "listenerEngine": "background_python",
+  "minConfidence": "Low",
+  "language": "",
+  "windowTitleContains": [
+    "Antigravity"
+  ],
+  "processNameContains": [
+    "Antigravity",
+    "agy"
+  ],
+  "activationMode": "auto",
+  "hotkey": "^m",
+  "uiButtonKeywords": [
+    "start voice",
+    "voice mode",
+    "iniciar modo voz",
+    "modo voz",
+    "voice",
+    "voz",
+    "microphone",
+    "micrófono"
+  ],
+  "uiActiveSkipKeywords": [
+    "stop voice",
+    "end voice",
+    "detener voz",
+    "finalizar voz",
+    "end call",
+    "hang up"
+  ],
+  "cooldownSeconds": 10,
+  "toggleListenHotkey": "Alt+F5",
+  "startListeningOnLaunch": true,
+  "playSound": true,
+  "antigravityLaunchPath": "%LOCALAPPDATA%\\Programs\\antigravity\\Antigravity.exe"
+}
